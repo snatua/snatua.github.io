@@ -51,7 +51,7 @@ page-layout: full
 <div class="sn-section-head"><h2 id="sn-news-heading">News and Updates</h2></div>
 <div class="sn-news-year">
 <h3>2026</h3>
-<ul class="sn-news-list"><li>First-author <a href="https://doi.org/10.64898/2026.10.01.754988" rel="noopener noreferrer" target="_blank">preprint</a> on genetic background and embryonic heat stress became available.</li><li>Co-authored an article in <a href="https://doi.org/10.1016/j.molmet.2026.102418" rel="noopener noreferrer" target="_blank"><em>Molecular Metabolism</em></a>.</li><li>Received the Graduate College Dissertation Completion Fellowship.</li>
+<ul class="sn-news-list"><li>First-author <a href="https://doi.org/10.64898/2026.10.01.754988" rel="noopener noreferrer" target="_blank">preprint</a> on genetic background and embryonic heat stress became available.</li><li>Co-authored an article in <a href="https://doi.org/10.1016/j.molmet.2026.102418" rel="noopener noreferrer" target="_blank"><em>Molecular Metabolism</em></a>.</li><li>Received the Graduate College <strong>Dissertation Completion Fellowship</strong>.</li>
 <li>Presented a poster at the Gordon Research Conference on Post-Transcriptional Gene Regulation in Portland, Maine.</li>
 <li>Delivered an <strong>oral talk</strong> at the accompanying Gordon Research Seminar.</li>
 <li>Delivered an <strong>oral talk</strong> at the Annual RNA Symposium in Ann Arbor, Michigan.</li>
