@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
@@ -60,6 +61,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<meta name="google-site-verification" content="wPrz1HxelE268mOPzx554C4o6gKGz60G__7AmGRXY44">
 
 
 <link rel="stylesheet" href="styles.css">
@@ -319,19 +321,19 @@ ul.task-list li input[type="checkbox"] {
 <p>How do tissues and organisms sense changes in physiological state and convert them into adaptive responses? I investigate how gene-regulatory programs implement these responses across development, organ systems and species.</p>
 </div>
 <section id="rna-regulation-and-developmental-timing" class="level2">
-<h2 data-anchor-id="rna-regulation-and-developmental-timing">RNA regulation and developmental timing</h2>
+<h2 class="anchored" data-anchor-id="rna-regulation-and-developmental-timing">RNA regulation and developmental timing</h2>
 <p>My doctoral research in the <strong>Kalsotra laboratory</strong> at the University of Illinois Urbana-Champaign examines how RNA processing and post-transcriptional regulation shape heart development. I am interested in how alternative splicing, intron retention and mRNA 3′-end processing coordinate gene expression during cardiac maturation.</p>
 </section>
 <section id="physiological-stress-and-adaptation" class="level2">
-<h2 data-anchor-id="physiological-stress-and-adaptation">Physiological stress and adaptation</h2>
+<h2 class="anchored" data-anchor-id="physiological-stress-and-adaptation">Physiological stress and adaptation</h2>
 <p>I investigate how gene-regulatory programs enable organs to adapt to physiological stress and how these programs intersect with development and disease.</p>
 </section>
 <section id="rna-regulation-in-cancer-and-hypoxia" class="level2">
-<h2 data-anchor-id="rna-regulation-in-cancer-and-hypoxia">RNA regulation in cancer and hypoxia</h2>
+<h2 class="anchored" data-anchor-id="rna-regulation-in-cancer-and-hypoxia">RNA regulation in cancer and hypoxia</h2>
 <p>My earlier research at IISER Bhopal focused on oxygen-responsive alternative splicing, RNA-binding proteins and regulation of the cancer transcriptome.</p>
 </section>
 <section id="experimental-and-computational-approaches" class="level2">
-<h2 data-anchor-id="experimental-and-computational-approaches">Experimental and computational approaches</h2>
+<h2 class="anchored" data-anchor-id="experimental-and-computational-approaches">Experimental and computational approaches</h2>
 <p>I combine mouse and <em>Drosophila</em> models, human tissues, and mammalian cell systems with molecular assays, imaging and transcriptomics. My computational work includes bulk and subcellular RNA-seq, single-cell and single-nucleus RNA-seq, long-read direct RNA sequencing, alternative splicing, intron retention and alternative polyadenylation analyses.</p>
 <p><a href="./publications.html">Publications and preprints</a> · <a href="./software.html">Research software and code</a></p>
 
@@ -389,6 +391,13 @@ ul.task-list li input[type="checkbox"] {
       window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     

@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
@@ -60,6 +61,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<meta name="google-site-verification" content="wPrz1HxelE268mOPzx554C4o6gKGz60G__7AmGRXY44">
 
 
 <link rel="stylesheet" href="styles.css">
@@ -303,15 +305,15 @@ ul.task-list li input[type="checkbox"] {
 <h1>Website V3 — update notes</h1>
 <p>Back up any locally edited source files before extracting the ZIP into your existing repository. This update replaces <code>_quarto.yml</code>, <code>index.qmd</code>, <code>styles.css</code>, <code>research.qmd</code>, <code>publications.qmd</code>, <code>about.qmd</code> and <code>cv.qmd</code>. It adds <code>assets/profile.jpg</code> (a neutral initials placeholder). It does not replace <code>software.qmd</code>, <code>.gitignore</code>, <code>README.md</code>, or <code>.git/</code>.</p>
 <section id="add-your-photo" class="level2">
-<h2 data-anchor-id="add-your-photo">Add your photo</h2>
+<h2 class="anchored" data-anchor-id="add-your-photo">Add your photo</h2>
 <p>Replace <code>assets/profile.jpg</code> with your own JPEG (preferably a high-quality head-and-shoulders portrait). Keep the name and extension exactly the same. In <code>index.qmd</code>, update the image alt text to <code>Portrait of Subhashis Natua</code>. Do not upload a full-resolution original containing private GPS metadata; use an exported, resized JPEG without location metadata.</p>
 </section>
 <section id="add-news" class="level2">
-<h2 data-anchor-id="add-news">Add news</h2>
+<h2 class="anchored" data-anchor-id="add-news">Add news</h2>
 <p>In <code>index.qmd</code>, find <code>News and Updates</code>. Each year is a <code>sn-news-year</code> block. Copy an existing <code>&lt;li&gt;</code> line and edit the date and text. Newest known dates go first; entries without an exact month/day are grouped under Year highlights. To add a year, copy a full year block and insert above the previous year.</p>
 </section>
 <section id="preview" class="level2">
-<h2 data-anchor-id="preview">Preview</h2>
+<h2 class="anchored" data-anchor-id="preview">Preview</h2>
 <p>From the repository: <code>quarto preview</code>. This revision retains the V2 Quarto layout. A local browser reconstruction was tested; native Quarto rendering must be verified on your Mac. Publication metadata and CV dates were taken from your supplied CV, not independently verified. Unpublished manuscripts, journal review status and reference contacts are intentionally omitted. No CV PDF is included.</p>
 
 
@@ -369,6 +371,13 @@ ul.task-list li input[type="checkbox"] {
       window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     

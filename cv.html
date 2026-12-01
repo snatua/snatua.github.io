@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
@@ -60,6 +61,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<meta name="google-site-verification" content="wPrz1HxelE268mOPzx554C4o6gKGz60G__7AmGRXY44">
 
 
 <link rel="stylesheet" href="styles.css">
@@ -320,14 +322,14 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p><a href="mailto:snatua2@illinois.edu">Email</a> · <a href="https://orcid.org/0000-0003-3973-2842">ORCID</a> · <a href="https://scholar.google.com/citations?user=xx7voMAAAAAJ">Google Scholar</a> · <a href="https://github.com/snatua">GitHub</a></p>
 <section id="education" class="level2">
-<h2 data-anchor-id="education">Education</h2>
+<h2 class="anchored" data-anchor-id="education">Education</h2>
 <p><strong>2021–present · PhD, Biochemistry</strong> (expected Summer 2027)<br>
 University of Illinois Urbana-Champaign · Advisor: Auinash Kalsotra, PhD</p>
 <p><strong>2015–2020 · BS–MS (Dual Degree), Biological Sciences</strong><br>
 Indian Institute of Science Education and Research Bhopal · Advisor: Sanjeev Shukla, PhD</p>
 </section>
 <section id="research-experience" class="level2">
-<h2 data-anchor-id="research-experience">Research experience</h2>
+<h2 class="anchored" data-anchor-id="research-experience">Research experience</h2>
 <ul>
 <li><strong>2021–present:</strong> Doctoral Researcher, University of Illinois Urbana-Champaign.</li>
 <li><strong>2019–2021:</strong> MS Research and Project Fellow, IISER Bhopal.</li>
@@ -337,7 +339,7 @@ Indian Institute of Science Education and Research Bhopal · Advisor: Sanjeev Sh
 </ul>
 </section>
 <section id="fellowships-and-honors" class="level2">
-<h2 data-anchor-id="fellowships-and-honors">Fellowships and honors</h2>
+<h2 class="anchored" data-anchor-id="fellowships-and-honors">Fellowships and honors</h2>
 <ul>
 <li><strong>2026–2027:</strong> Graduate College Dissertation Completion Fellowship, UIUC.</li>
 <li><strong>2025–2026:</strong> Merit Mentoring &amp; Professional Network Fellowship, College of Liberal Arts and Sciences, UIUC.</li>
@@ -347,7 +349,7 @@ Indian Institute of Science Education and Research Bhopal · Advisor: Sanjeev Sh
 <li><strong>2015–2020:</strong> INSPIRE Scholarship, Department of Science and Technology, Government of India.</li>
 </ul>
 <section id="presentation-and-travel-awards" class="level3">
-<h3 data-anchor-id="presentation-and-travel-awards">Presentation and travel awards</h3>
+<h3 class="anchored" data-anchor-id="presentation-and-travel-awards">Presentation and travel awards</h3>
 <ul>
 <li><strong>2023:</strong> Conference Presentation/Travel Award, Keystone Symposia: Heart Development and Disease — From Genes to Cures.</li>
 <li><strong>2022:</strong> Outstanding Poster Presentation Award, Rustbelt RNA Meeting.</li>
@@ -356,7 +358,7 @@ Indian Institute of Science Education and Research Bhopal · Advisor: Sanjeev Sh
 </section>
 </section>
 <section id="selected-conference-presentations" class="level2">
-<h2 data-anchor-id="selected-conference-presentations">Selected conference presentations</h2>
+<h2 class="anchored" data-anchor-id="selected-conference-presentations">Selected conference presentations</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -440,7 +442,7 @@ Indian Institute of Science Education and Research Bhopal · Advisor: Sanjeev Sh
 </table>
 </section>
 <section id="technical-expertise" class="level2">
-<h2 data-anchor-id="technical-expertise">Technical expertise</h2>
+<h2 class="anchored" data-anchor-id="technical-expertise">Technical expertise</h2>
 <ul>
 <li><strong>Model systems:</strong> Mouse, <em>Drosophila</em>, human tissues and mammalian cell culture.</li>
 <li><strong>Genomics:</strong> Bulk and subcellular RNA-seq, scRNA-seq/snRNA-seq, Oxford Nanopore direct RNA-seq, spatial transcriptomics and Ribo-seq.</li>
@@ -449,7 +451,7 @@ Indian Institute of Science Education and Research Bhopal · Advisor: Sanjeev Sh
 </ul>
 </section>
 <section id="further-information" class="level2">
-<h2 data-anchor-id="further-information">Further information</h2>
+<h2 class="anchored" data-anchor-id="further-information">Further information</h2>
 <p><a href="./publications.html">Publications</a> · <a href="./about.html">Teaching, mentoring and service</a></p>
 <!-- A reviewed public-facing CV PDF can be added later. Do not upload private reference information. -->
 
@@ -507,6 +509,13 @@ Indian Institute of Science Education and Research Bhopal · Advisor: Sanjeev Sh
       window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     

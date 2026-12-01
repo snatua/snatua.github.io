@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
@@ -60,6 +61,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<meta name="google-site-verification" content="wPrz1HxelE268mOPzx554C4o6gKGz60G__7AmGRXY44">
 
 
 <link rel="stylesheet" href="styles.css">
@@ -319,7 +321,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Before joining Illinois, I earned a BS–MS dual degree in Biological Sciences at the <a href="https://www.iiserb.ac.in/">Indian Institute of Science Education and Research (IISER) Bhopal</a>, where I studied hypoxia-responsive RNA splicing and cancer biology with <a href="https://sshuklagroup.iiserb.ac.in/">Dr.&nbsp;Sanjeev Shukla</a>. In 2019, I conducted research at Illinois as a Khorana Scholar.</p>
 <p>When I’m not doing science, you’ll often find me trying out a new recipe or exploring somewhere with my camera.</p>
 <section id="academic-background" class="level2">
-<h2 data-anchor-id="academic-background">Academic background</h2>
+<h2 class="anchored" data-anchor-id="academic-background">Academic background</h2>
 <ul>
 <li><strong>2021–present:</strong> PhD in Biochemistry, <a href="https://illinois.edu/">University of Illinois Urbana-Champaign</a>.</li>
 <li><strong>2015–2020:</strong> BS–MS in Biological Sciences, <a href="https://www.iiserb.ac.in/">IISER Bhopal</a>.</li>
@@ -380,6 +382,13 @@ ul.task-list li input[type="checkbox"] {
       window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     

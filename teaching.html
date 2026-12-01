@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
@@ -60,6 +61,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<meta name="google-site-verification" content="wPrz1HxelE268mOPzx554C4o6gKGz60G__7AmGRXY44">
 
 
 <link rel="stylesheet" href="styles.css">
@@ -319,7 +321,7 @@ ul.task-list li input[type="checkbox"] {
 <p>I enjoy helping students connect biochemical concepts with experimental reasoning and develop confidence as independent researchers.</p>
 </div>
 <section id="teaching" class="level2">
-<h2 data-anchor-id="teaching">Teaching</h2>
+<h2 class="anchored" data-anchor-id="teaching">Teaching</h2>
 <p><strong>2024–2026 · Teaching Assistant, MCB 354: Biochemical &amp; Physical Basis of Life</strong><br>
 University of Illinois Urbana-Champaign. Led discussion sections and developed course materials for approximately 100 students per semester.</p>
 <p><strong>2024–2026 · Guest Lecturer, MCB 354</strong><br>
@@ -328,13 +330,13 @@ Delivered lectures on cellular energetics, reciprocal regulation of glycolysis a
 Laboratory instructor and discussion leader, approximately 100 students.</p>
 </section>
 <section id="research-mentoring" class="level2">
-<h2 data-anchor-id="research-mentoring">Research mentoring</h2>
+<h2 class="anchored" data-anchor-id="research-mentoring">Research mentoring</h2>
 <p>In the Kalsotra laboratory, I have mentored <strong>eight undergraduate</strong> researchers and <strong>seven graduate</strong> rotation students.</p>
 <p><strong>2025–2026 · Merit Mentoring &amp; Professional Network, LAS 199</strong><br>
 Mentored first- and second-year students in biological sciences, chemical sciences and mathematics, emphasizing academic success, professional development and research guidance.</p>
 </section>
 <section id="leadership-and-service" class="level2">
-<h2 data-anchor-id="leadership-and-service">Leadership and service</h2>
+<h2 class="anchored" data-anchor-id="leadership-and-service">Leadership and service</h2>
 <ul>
 <li><strong>2024–present:</strong> Founding Committee Member, Illinois RNA Club.</li>
 <li><strong>2025:</strong> Organizing Committee Member, School of Molecular and Cellular Biology Graduate Research Retreat.</li>
@@ -398,6 +400,13 @@ Mentored first- and second-year students in biological sciences, chemical scienc
       window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
