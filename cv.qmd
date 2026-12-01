@@ -1,0 +1,71 @@
+---
+title: "Curriculum vitae"
+---
+
+::: {.page-intro}
+Subhashis Natua · PhD Candidate and Dissertation Completion Fellow, University of Illinois Urbana-Champaign.
+:::
+
+[Email](mailto:snatua2@illinois.edu) · [ORCID](https://orcid.org/0000-0003-3973-2842) · [Google Scholar](https://scholar.google.com/citations?user=xx7voMAAAAAJ) · [GitHub](https://github.com/snatua)
+
+## Education
+
+**2021–present · PhD, Biochemistry** (expected Summer 2027)  
+University of Illinois Urbana-Champaign · Advisor: Auinash Kalsotra, PhD
+
+**2015–2020 · BS–MS (Dual Degree), Biological Sciences**  
+Indian Institute of Science Education and Research Bhopal · Advisor: Sanjeev Shukla, PhD
+
+## Research experience
+
+- **2021–present:** Doctoral Researcher, University of Illinois Urbana-Champaign.
+- **2019–2021:** MS Research and Project Fellow, IISER Bhopal.
+- **2019:** Khorana Research Scholar, University of Illinois Urbana-Champaign.
+- **2017:** Summer Research Intern, Advanced Centre for Treatment, Research and Education in Cancer, Navi Mumbai.
+- **2016:** Summer Research Intern, Indian Association for the Cultivation of Science, Kolkata.
+
+## Fellowships and honors
+
+- **2026–2027:** Graduate College Dissertation Completion Fellowship, UIUC.
+- **2025–2026:** Merit Mentoring & Professional Network Fellowship, College of Liberal Arts and Sciences, UIUC.
+- **2023–2024:** Dr. Michael A. Recny Graduate Fellowship in Biochemistry, UIUC.
+- **2021:** Molecular and Cellular Biology Graduate Fellowship, UIUC.
+- **2019:** Khorana Scholarship, Department of Biotechnology, Government of India, and Indo-U.S. Science and Technology Forum.
+- **2015–2020:** INSPIRE Scholarship, Department of Science and Technology, Government of India.
+
+### Presentation and travel awards
+
+- **2023:** Conference Presentation/Travel Award, Keystone Symposia: Heart Development and Disease — From Genes to Cures.
+- **2022:** Outstanding Poster Presentation Award, Rustbelt RNA Meeting.
+- **2022:** Best Poster Presentation Award, 30th International Conference on Intelligent Systems for Molecular Biology (ISMB).
+
+## Selected conference presentations
+
+| Year | Meeting | Presentation |
+|:--|:--|:--|
+| 2026 | Gordon Research Conference: Post-Transcriptional Gene Regulation | Poster |
+| 2026 | Gordon Research Seminar: Post-Transcriptional Gene Regulation | Oral & poster |
+| 2026 | Annual RNA Symposium, Ann Arbor | Oral & poster |
+| 2025 | Rustbelt RNA Meeting | Poster |
+| 2025 | RNA Society Annual Conference | Oral & poster |
+| 2025 | Weinstein Cardiovascular Development and Regeneration Conference | Poster |
+| 2025 | UIUC RNA Club Symposium | Oral |
+| 2024 | Gordon Research Conference: Post-Transcriptional Gene Regulation | Oral & poster |
+| 2024 | Gordon Research Seminar: Post-Transcriptional Gene Regulation | Poster |
+| 2023 | Rustbelt RNA Meeting | Poster |
+| 2023 | Keystone Symposia: Heart Development and Disease | Poster |
+| 2022 | Rustbelt RNA Meeting | Poster |
+| 2022 | ISMB | Short talk & poster |
+
+## Technical expertise
+
+- **Model systems:** Mouse, *Drosophila*, human tissues and mammalian cell culture.
+- **Genomics:** Bulk and subcellular RNA-seq, scRNA-seq/snRNA-seq, Oxford Nanopore direct RNA-seq, spatial transcriptomics and Ribo-seq.
+- **Analysis:** Alternative splicing, intron retention, differential expression, long-read isoforms, poly(A)-tail length and alternative polyadenylation; ODE/SDE modeling, Bayesian inference, R and Python.
+- **Molecular and imaging:** RT-PCR/qPCR, polysome profiling, nascent-protein labeling, immunoblotting, RNA FISH, histochemistry, immunofluorescence, confocal microscopy, ECG and echocardiography.
+
+## Further information
+
+[Publications](publications.qmd) · [Teaching, mentoring and service](about.qmd)
+
+<!-- A reviewed public-facing CV PDF can be added later. Do not upload private reference information. -->

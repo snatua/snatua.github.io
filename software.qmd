@@ -1,0 +1,13 @@
+---
+title: "Software & code"
+---
+
+::: {.page-intro}
+Reproducible computational workflows for transcriptomics and RNA biology.
+:::
+
+I use established bioinformatics methods alongside experiment-specific analysis workflows. Publication-associated code is intended to be shared through GitHub, with versioned archival releases in Zenodo where appropriate.
+
+[Visit my GitHub profile](https://github.com/snatua){.primary-link}
+
+<!-- Add study-specific public repository links and verified Zenodo version DOIs as they become available. -->

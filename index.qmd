@@ -1,0 +1,116 @@
+---
+title: "Subhashis Natua"
+page-layout: full
+---
+
+```{=html}
+<div class="sn-home">
+<div class="sn-hero">
+<div class="sn-hero-main">
+<h1>Subhashis Natua</h1>
+<p class="sn-intro">I study how living systems sense and adapt to change, from the development of an organism to its response to stress and disease. By combining experimental biology with computational approaches, I explore how cells regulate their genes to meet changing physiological demands.</p>
+
+</div>
+<aside aria-label="Academic affiliation and profiles" class="sn-profile">
+<img alt="Subhashis Natua" class="sn-portrait" height="880" src="assets/profile.jpg" width="800"/>
+<p class="sn-role">PhD candidate &amp;<br/>Dissertation Completion Fellow</p>
+<p class="sn-affiliation">Department of Biochemistry<br/>University of Illinois Urbana-Champaign</p>
+<div class="sn-profile-links">
+<a aria-label="Google Scholar" href="https://scholar.google.com/citations?user=xx7voMAAAAAJ" rel="noopener noreferrer" target="_blank" title="Google Scholar"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5L2 9zM6 11v5c3 3 9 3 12 0v-5M22 9v6"></path></svg></a>
+<a aria-label="ORCID" href="https://orcid.org/0000-0003-3973-2842" rel="noopener noreferrer" target="_blank" title="ORCID"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" fill="currentColor" r="11"></circle><path d="M7 10v7m3-7h3a3.5 3.5 0 0 1 0 7h-3z" fill="none" stroke="var(--sn-bg)" stroke-linecap="round" stroke-width="1.65"></path><circle cx="7" cy="7" fill="var(--sn-bg)" r="1"></circle></svg></a>
+<a aria-label="GitHub" href="https://github.com/snatua" rel="noopener noreferrer" target="_blank" title="GitHub"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path></svg></a>
+<a aria-label="Email" href="mailto:snatua2@illinois.edu" title="Email"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="m3 7 9 6 9-6"></path></svg></a>
+</div>
+</aside>
+</div>
+
+<section aria-labelledby="sn-research-heading" class="sn-section">
+<div class="sn-section-head">
+<h2 id="sn-research-heading">Research interests</h2>
+<a href="research.html" rel="noopener noreferrer" target="_blank">All research <span aria-hidden="true">→</span></a>
+</div>
+<div class="sn-grid">
+<div class="sn-topic">
+<p class="sn-label">01 / RNA</p>
+<h3>RNA regulation</h3>
+<p>How RNA processing and post-transcriptional control shape gene expression.</p>
+</div>
+<div class="sn-topic">
+<p class="sn-label">02 / Development</p>
+<h3>Developmental timing</h3>
+<p>How molecular programs coordinate the maturation of tissues and organs.</p>
+</div>
+<div class="sn-topic">
+<p class="sn-label">03 / Physiology</p>
+<h3>Stress adaptation</h3>
+<p>How tissues adjust gene expression in response to physiological challenges.</p>
+</div>
+</div>
+</section>
+<section aria-labelledby="sn-news-heading" class="sn-section sn-news">
+<div class="sn-section-head"><h2 id="sn-news-heading">News and Updates</h2></div>
+<div class="sn-news-year">
+<h3>2026</h3>
+<ul class="sn-news-list"><li>First-author <a href="https://doi.org/10.64898/2026.10.01.754988" rel="noopener noreferrer" target="_blank">preprint</a> on genetic background and embryonic heat stress became available.</li><li>Co-authored an article in <a href="https://doi.org/10.1016/j.molmet.2026.102418" rel="noopener noreferrer" target="_blank"><em>Molecular Metabolism</em></a>.</li><li>Received the Graduate College Dissertation Completion Fellowship.</li>
+<li>Presented a poster at the Gordon Research Conference on Post-Transcriptional Gene Regulation in Portland, Maine.</li>
+<li>Delivered an <strong>oral talk</strong> at the accompanying Gordon Research Seminar.</li>
+<li>Delivered an <strong>oral talk</strong> at the Annual RNA Symposium in Ann Arbor, Michigan.</li>
+
+</ul>
+</div>
+<div class="sn-news-year">
+<h3>2025</h3>
+<ul class="sn-news-list">
+<li>Presented a poster at the Rustbelt RNA Meeting in Huron, Ohio.</li>
+<li>Delivered an <strong>oral talk</strong> at the RNA Society Annual Conference in San Diego, California.</li>
+<li>Presented a poster at the Weinstein Cardiovascular Development and Regeneration Conference in Milwaukee, Wisconsin.</li>
+<li>Delivered an <strong>oral talk</strong> at the Illinois RNA Club Symposium.</li>
+<li>Received the Merit Mentoring &amp; Professional Network Fellowship.</li><li>Co-authored an article in <a href="https://doi.org/10.1038/s41467-025-63251-2" rel="noopener noreferrer" target="_blank"><em>Nature Communications</em></a>.</li><li>Co-authored an article in <a href="https://doi.org/10.1152/ajpcell.00451.2025" rel="noopener noreferrer" target="_blank"><em>American Journal of Physiology–Cell Physiology</em></a>.</li><li>Co-first-author <a href="https://doi.org/10.1101/2025.01.02.631102" rel="noopener noreferrer" target="_blank">cofilin preprint</a> became available.</li>
+</ul>
+</div>
+<div class="sn-news-year">
+<h3>2024</h3>
+<ul class="sn-news-list">
+<li>Delivered an <strong>oral talk</strong> at the Gordon Research Conference on Post-Transcriptional Gene Regulation.</li>
+<li>Served as a <strong>session leader</strong> and presented a poster at the Gordon Research Seminar.</li>
+<li>Became a <strong>founding committee member</strong> of the Illinois RNA Club.</li>
+</ul>
+</div>
+<div class="sn-news-year">
+<h3>2023</h3>
+<ul class="sn-news-list">
+<li>Presented a poster at the Rustbelt RNA Meeting in East Lansing, Michigan.</li>
+<li>Presented a poster at the Keystone Symposium on Heart Development and Disease in Santa Fe, New Mexico; received a conference presentation/travel award.</li>
+<li>Received the <strong>Dr. Michael A. Recny Graduate Fellowship</strong> in Biochemistry.</li>
+</ul>
+</div>
+<div class="sn-news-year">
+<h3>2022</h3>
+<ul class="sn-news-list">
+<li>Presented at the Rustbelt RNA Meeting in Cleveland, Ohio, and received an <strong>Outstanding Poster Presentation Award</strong>.</li>
+<li>Delivered a <strong>short talk</strong> and poster at ISMB in Madison, Wisconsin, and received a Best Poster Presentation Award.</li>
+<li>Co-first-authored a review in <a href="https://doi.org/10.1002/wrna.1676" rel="noopener noreferrer" target="_blank"><em>WIREs RNA</em></a>.</li>
+</ul>
+</div>
+<div class="sn-news-year">
+<h3>2021</h3>
+<ul class="sn-news-list">
+<li><strong>Started PhD</strong> in Biochemistry at the University of Illinois Urbana-Champaign.</li><li>Received the Molecular and Cellular Biology Graduate Fellowship.</li><li>Published a first-author review in <a href="https://doi.org/10.1007/s00018-020-03727-0" rel="noopener noreferrer" target="_blank"><em>Cellular and Molecular Life Sciences</em></a>.</li><li>Co-authored an article in <a href="https://doi.org/10.1038/s41389-021-00347-6" rel="noopener noreferrer" target="_blank"><em>Oncogenesis</em></a>.</li>
+</ul>
+</div>
+<div class="sn-news-year">
+<h3>2020</h3>
+<ul class="sn-news-list">
+<li>Completed a BS–MS dual degree in Biological Sciences at IISER Bhopal.</li><li>Co-authored an article in <a href="https://doi.org/10.1093/narcan/zcaa021" rel="noopener noreferrer" target="_blank"><em>NAR Cancer</em></a>.</li>
+</ul>
+</div>
+<div class="sn-news-year">
+<h3>2019</h3>
+<ul class="sn-news-list">
+<li>Received the <strong>Khorana Scholarship</strong> and conducted research at the University of Illinois Urbana-Champaign.</li>
+</ul>
+</div>
+</section>
+</div>
+
+```

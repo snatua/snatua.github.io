@@ -1,0 +1,25 @@
+---
+title: "Research"
+---
+
+::: {.page-intro}
+How do tissues and organisms sense changes in physiological state and convert them into adaptive responses? I investigate how gene-regulatory programs implement these responses across development, organ systems and species.
+:::
+
+## RNA regulation and developmental timing
+
+My doctoral research in the **Kalsotra laboratory** at the University of Illinois Urbana-Champaign examines how RNA processing and post-transcriptional regulation shape heart development. I am interested in how alternative splicing, intron retention and mRNA 3′-end processing coordinate gene expression during cardiac maturation.
+
+## Physiological stress and adaptation
+
+I investigate how gene-regulatory programs enable organs to adapt to physiological stress and how these programs intersect with development and disease.
+
+## RNA regulation in cancer and hypoxia
+
+My earlier research at IISER Bhopal focused on oxygen-responsive alternative splicing, RNA-binding proteins and regulation of the cancer transcriptome.
+
+## Experimental and computational approaches
+
+I combine mouse and *Drosophila* models, human tissues, and mammalian cell systems with molecular assays, imaging and transcriptomics. My computational work includes bulk and subcellular RNA-seq, single-cell and single-nucleus RNA-seq, long-read direct RNA sequencing, alternative splicing, intron retention and alternative polyadenylation analyses.
+
+[Publications and preprints](publications.qmd) · [Research software and code](software.qmd)

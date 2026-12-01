@@ -1,0 +1,97 @@
+---
+title: "Publications"
+---
+
+::: {.page-intro}
+Research articles and scholarly work, listed in reverse chronological order. † indicates equal contribution. For citation information, see [Google Scholar](https://scholar.google.com/citations?user=xx7voMAAAAAJ){target="_blank" rel="noopener noreferrer"}.
+:::
+
+::: {.pub-entry}
+[Inbred and outcrossed *Drosophila* embryos diverge in stress defense and developmental maintenance during heat stress.]{.pub-title}
+
+**Natua, S.**, Biswas, D., Rashid, F., Kalsotra, A., & Sokac, A.M.
+
+[*bioRxiv* · 2026]{.pub-meta}
+
+[DOI](https://doi.org/10.64898/2026.10.01.754988){target="_blank" rel="noopener noreferrer"} · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42926394/){target="_blank" rel="noopener noreferrer"}
+:::
+
+::: {.pub-entry}
+[Endurance exercise elicits a hepatic memory associated with improved metabolic function and protein secretion.]{.pub-title}
+
+Huang, Y., Weidenhamer, C.J., Dabirian, N., Kasperek, N., Molina, D., Deyhle, S., **Natua, S.**, Amengual, J., Allen, J.M., Kalsotra, A., & Hernández-Saavedra, D.
+
+[*Molecular Metabolism* · 2026]{.pub-meta}
+
+[DOI](https://doi.org/10.1016/j.molmet.2026.102418){target="_blank" rel="noopener noreferrer"} · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42425408/){target="_blank" rel="noopener noreferrer"}
+:::
+
+::: {.pub-entry}
+[Muscle memory of exercise optimizes mitochondrial metabolism to support skeletal muscle growth.]{.pub-title}
+
+Weidenhamer, C.J., Huang, Y.H., **Natua, S.**, Kalsotra, A., & Hernández-Saavedra, D.
+
+[*American Journal of Physiology–Cell Physiology* · 2025]{.pub-meta}
+
+[DOI](https://doi.org/10.1152/ajpcell.00451.2025){target="_blank" rel="noopener noreferrer"} · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40938831/){target="_blank" rel="noopener noreferrer"}
+:::
+
+::: {.pub-entry}
+[Dysregulated RNA splicing impairs regeneration in alcohol-associated liver disease.]{.pub-title}
+
+Chembazhi, U.V.†, Bangru, S.†, Dutta, R.K., Das, D., Peiffer, B., **Natua, S.**, Toohill, K., Leona, A., Purwar, I., Bhowmik, A., Goyal, Y., Sun, Z., Diehl, A.M., & Kalsotra, A.
+
+[*Nature Communications* · 2025]{.pub-meta}
+
+[DOI](https://doi.org/10.1038/s41467-025-63251-2){target="_blank" rel="noopener noreferrer"} · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40931030/){target="_blank" rel="noopener noreferrer"}
+:::
+
+::: {.pub-entry}
+[Reducing Cofilin dosage promotes stress adaptation and thermotolerance in *Drosophila melanogaster* embryos.]{.pub-title}
+
+Biel, N.†, **Natua, S.†**, Rashid, F., Biswas, D., Wang, T.Y., Chou, T.F., Kalsotra, A., & Sokac, A.M.
+
+[*bioRxiv* · 2025]{.pub-meta}
+
+[DOI](https://doi.org/10.1101/2025.01.02.631102){target="_blank" rel="noopener noreferrer"} · [PubMed](https://pubmed.ncbi.nlm.nih.gov/39803506/){target="_blank" rel="noopener noreferrer"}
+:::
+
+::: {.pub-entry}
+[Interplay within tumor microenvironment orchestrates neoplastic RNA metabolism and transcriptome diversity.]{.pub-title}
+
+**Natua, S.†**, Dhamdhere, S.G.†, Mutnuru, S.A.†, & Shukla, S.
+
+[*WIREs RNA* · 2022]{.pub-meta}
+
+[DOI](https://doi.org/10.1002/wrna.1676){target="_blank" rel="noopener noreferrer"} · [PubMed](https://pubmed.ncbi.nlm.nih.gov/34109748/){target="_blank" rel="noopener noreferrer"}
+:::
+
+::: {.pub-entry}
+[E2F1 and epigenetic modifiers orchestrate breast cancer progression by regulating oxygen-dependent ESRP1 expression.]{.pub-title}
+
+Ashok, C.†, Ahuja, N.†, **Natua, S.**, Mishra, J., Samaiya, A., & Shukla, S.
+
+[*Oncogenesis* · 2021]{.pub-meta}
+
+[DOI](https://doi.org/10.1038/s41389-021-00347-6){target="_blank" rel="noopener noreferrer"} · [PubMed](https://pubmed.ncbi.nlm.nih.gov/34362878/){target="_blank" rel="noopener noreferrer"}
+:::
+
+::: {.pub-entry}
+[Hypoxia-induced alternative splicing in human diseases: the pledge, the turn, and the prestige.]{.pub-title}
+
+**Natua, S.**, Ashok, C., & Shukla, S.
+
+[*Cellular and Molecular Life Sciences* · 2021]{.pub-meta}
+
+[DOI](https://doi.org/10.1007/s00018-020-03727-0){target="_blank" rel="noopener noreferrer"} · [PubMed](https://pubmed.ncbi.nlm.nih.gov/33386889/){target="_blank" rel="noopener noreferrer"}
+:::
+
+::: {.pub-entry}
+[Hypoxia-induced TGF-β–RBFOX2–ESRP1 axis regulates human MENA alternative splicing and promotes EMT in breast cancer.]{.pub-title}
+
+Ahuja, N.†, Ashok, C.†, **Natua, S.**, Pant, D., Cherian, A., Pandkar, M.R., Yadav, P., Narayanan, S.S.V., Mishra, J., Samaiya, A., & Shukla, S.
+
+[*NAR Cancer* · 2020]{.pub-meta}
+
+[DOI](https://doi.org/10.1093/narcan/zcaa021){target="_blank" rel="noopener noreferrer"} · [PubMed](https://pubmed.ncbi.nlm.nih.gov/33089214/){target="_blank" rel="noopener noreferrer"}
+:::

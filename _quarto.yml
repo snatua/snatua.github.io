@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets/profile.jpg
+
+website:
+  title: "Subhashis Natua"
+  site-url: https://snatua.github.io
+  description: "RNA biology, development and stress physiology."
+  search: false
+  navbar:
+    background: light
+    foreground: dark
+    pinned: true
+    right:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About Me
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: software.qmd
+        text: Software
+      - href: teaching.qmd
+        text: Teaching & Mentoring
+      - href: cv.qmd
+        text: CV
+  page-footer:
+    left: "Subhashis Natua"
+    right: "University of Illinois Urbana-Champaign"
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: false
+    page-layout: article
+    anchor-sections: false
+    link-external-newwindow: true
