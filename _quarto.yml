@@ -39,6 +39,7 @@ format:
       dark: darkly
     css: styles.css
     toc: false
-    page-layout: article
-    anchor-sections: false
     link-external-newwindow: true
+    include-in-header:
+      text: |
+        <meta name="google-site-verification" content="wPrz1HxelE268mOPzx554C4o6gKGz60G__7AmGRXY44" />
