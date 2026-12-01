@@ -1,0 +1,299 @@
+/* Site-wide palette; Quarto controls theme switching and navigation. */
+:root {
+  --sn-bg: #fafaf8;
+  --sn-ink: #182d43;
+  --sn-text: #34465a;
+  --sn-muted: #536477;
+  --sn-line: #d9dfe3;
+  --sn-accent: #236966;
+  --sn-button: #18334c;
+  --sn-button-text: #fff;
+  --sn-serif: Georgia, 'Times New Roman', serif;
+  --sn-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+}
+body.quarto-dark {
+  --sn-bg: #17212b;
+  --sn-ink: #eef3f6;
+  --sn-text: #cdd8e2;
+  --sn-muted: #afbecb;
+  --sn-line: #3b4b59;
+  --sn-accent: #8ccbc4;
+  --sn-button: #d8e7f1;
+  --sn-button-text: #18334c;
+}
+body {background: var(--sn-bg); color: var(--sn-text); font: 400 16px/1.7 var(--sn-sans);}
+a {color: var(--sn-accent); text-underline-offset: .2em;}
+a:hover {color: var(--sn-ink);}
+a:focus-visible, button:focus-visible {outline: 2px solid var(--sn-accent); outline-offset: 4px;}
+#quarto-header .navbar {background: var(--sn-bg) !important; border-bottom: 1px solid var(--sn-line); box-shadow: none; padding: .85rem 0;}
+#quarto-header .navbar-container {width: 100%; max-width: 1176px; margin: 0 auto; padding-inline: 28px;}
+#quarto-header .navbar-brand, #quarto-header .navbar-title {color: var(--sn-ink) !important; font-size: 1.05rem; font-weight: 650; letter-spacing: -.025em;}
+#quarto-header .nav-link {color: var(--sn-muted) !important; font-size: .89rem; padding-inline: .65rem;}
+#quarto-header .nav-link.active, #quarto-header .nav-link:hover {color: var(--sn-accent) !important;}
+#quarto-header .navbar-toggler {border-color: var(--sn-line); color: var(--sn-ink);}
+#quarto-header .navbar-toggler-icon {background-image: none; position: relative; width: 22px; height: 16px; border-top: 2px solid var(--sn-ink); border-bottom: 2px solid var(--sn-ink);}
+#quarto-header .navbar-toggler-icon::after {content: ''; position: absolute; left: 0; right: 0; top: 5px; border-top: 2px solid var(--sn-ink);}
+#quarto-header .quarto-color-scheme-toggle {color: var(--sn-ink) !important;}
+/* Shared page frame is defined at the end of this stylesheet. */
+main.content:has(.sn-home) > #title-block-header {display: none !important;}
+.sn-home, .sn-home * {box-sizing: border-box;}
+.sn-home {width: 100%; min-width: 0; color: var(--sn-text); padding-bottom: 4rem;}
+.sn-home p, .sn-home h1, .sn-home h2, .sn-home h3 {margin: 0; padding: 0; border: 0;}
+.sn-hero {display: grid; grid-template-columns: minmax(0, 1fr) minmax(215px, .38fr); align-items: center; gap: clamp(32px, 7vw, 100px); padding: clamp(56px, 7.5vw, 102px) 0 clamp(48px, 6vw, 80px);}
+.sn-hero-main, .sn-profile, .sn-topic {min-width: 0;}
+.sn-home .sn-kicker {color: var(--sn-accent); font-size: .75rem; font-weight: 650; letter-spacing: .085em; text-transform: uppercase; display: flex; align-items: center; gap: .6rem; margin-bottom: 22px;}
+.sn-dot {width: 7px; height: 7px; border-radius: 50%; background: var(--sn-accent); flex: 0 0 7px;}
+.sn-home h1 {font-family: var(--sn-serif); font-size: clamp(2.9rem, 6vw, 5.2rem); line-height: 1.05; font-weight: 400; letter-spacing: -.055em; color: var(--sn-ink); margin-bottom: 22px; text-wrap: balance;}
+.sn-period {color: var(--sn-accent);}
+.sn-home .sn-lead {font-family: var(--sn-serif); font-size: clamp(1.35rem, 2.25vw, 1.85rem); line-height: 1.4; letter-spacing: -.018em; max-width: 36ch; color: var(--sn-ink); margin-bottom: 17px;}
+.sn-home .sn-summary {font-size: 1.02rem; line-height: 1.75; max-width: 62ch;}
+.sn-actions {display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 27px;}
+.sn-button, .primary-link {display: inline-flex; align-items: center; gap: 1.25rem; padding: .64rem 1rem; background: var(--sn-button); color: var(--sn-button-text) !important; font-size: .9rem; font-weight: 600; border: 1px solid var(--sn-button); border-radius: 5px; text-decoration: none; line-height: 1.5;}
+.sn-button:hover, .primary-link:hover {opacity: .85;}
+.sn-outline {background: transparent; border-color: var(--sn-line); color: var(--sn-ink) !important;}
+.sn-profile {border-left: 1px solid var(--sn-line); padding-left: 28px; align-self: center;}
+.sn-home .sn-label, .eyebrow {font-size: .72rem; line-height: 1.5; color: var(--sn-muted); letter-spacing: .09em; text-transform: uppercase; font-weight: 650;}
+.sn-home .sn-role {font-size: 1.22rem; line-height: 1.4; font-weight: 600; color: var(--sn-ink); margin: 14px 0 10px; letter-spacing: -.015em;}
+.sn-home .sn-affiliation {font-size: .93rem; line-height: 1.55; color: var(--sn-muted);}
+.sn-profile-links {display: grid; gap: 9px; margin-top: 24px; max-width: 175px;}
+.sn-profile-links a {display: flex; justify-content: space-between; align-items: baseline; gap: 8px; text-decoration: none; font-size: .9rem;}
+.sn-section {border-top: 1px solid var(--sn-line); padding-top: 25px; margin: 0 0 45px;}
+.sn-section-head {display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 24px; flex-wrap: wrap;}
+.sn-home h2 {color: var(--sn-ink); font-size: 1.4rem; line-height: 1.3; letter-spacing: -.025em; font-weight: 620;}
+.sn-section-head a, .sn-paper a {font-size: .88rem; text-decoration: none; font-weight: 550;}
+.sn-grid {display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(20px, 4vw, 54px);}
+.sn-topic {border-top: 2px solid var(--sn-accent); padding-top: 13px;}
+.sn-home h3 {color: var(--sn-ink); font-size: 1.11rem; font-weight: 620; line-height: 1.35; letter-spacing: -.015em; margin: 10px 0 9px;}
+.sn-topic p:not(.sn-label), .sn-paper p:not(.sn-label) {font-size: .95rem; line-height: 1.65;}
+.sn-paper {display: grid; grid-template-columns: minmax(110px, .23fr) minmax(0, 1fr); gap: 24px; align-items: baseline;}
+.sn-paper h3 {margin-top: 0;}
+.sn-paper a {display: inline-block; margin-top: 10px;}
+.sn-work {margin-bottom: 0;}
+/* Interior pages retain Quarto's standard article grid. */
+main.content:not(:has(.sn-home)) {padding-top: 2rem; padding-bottom: 3.5rem;}
+main.content:not(:has(.sn-home)) h1.title {color: var(--sn-ink); font-family: var(--sn-serif); font-size: clamp(2.1rem, 4.5vw, 3.3rem); font-weight: 400; line-height: 1.15; letter-spacing: -.04em;}
+main.content:not(:has(.sn-home)) h2 {color: var(--sn-ink); font-size: 1.4rem; letter-spacing: -.02em; border-bottom: 1px solid var(--sn-line); padding-bottom: .5rem;}
+main.content:not(:has(.sn-home)) h3 {color: var(--sn-ink); font-size: 1.12rem;}
+.page-intro {color: var(--sn-muted); font-size: 1.12rem; line-height: 1.7; margin-bottom: 2rem;}
+.nav-footer {background: var(--sn-bg); border-top: 1px solid var(--sn-line); color: var(--sn-muted); font-size: .84rem;}
+.nav-footer a {color: var(--sn-accent);}
+@media (max-width: 991px) {#quarto-header .navbar-container {padding-inline: 24px;}}
+@media (max-width: 760px) {
+  #quarto-header .navbar-container {padding-inline: 20px;}
+  .sn-hero {grid-template-columns: 1fr; gap: 30px; padding: 44px 0 35px;}
+  .sn-home .sn-kicker {margin-bottom: 17px;}
+  .sn-home h1 {font-size: clamp(2.65rem, 9vw, 4rem); margin-bottom: 18px;}
+  .sn-profile {padding-left: 17px;}
+  .sn-profile-links {display: flex; flex-wrap: wrap; max-width: none; gap: 18px; margin-top: 15px;}
+  .sn-profile-links a {gap: 8px;}
+  .sn-grid {grid-template-columns: 1fr; gap: 22px;}
+  .sn-section {margin-bottom: 32px;}
+  .sn-paper {grid-template-columns: 1fr; gap: 8px;}
+  .sn-home {padding-bottom: 2rem;}
+}
+
+/* Version 3: portrait, biography and reverse-chronological news. */
+.sn-hero {grid-template-columns: minmax(0, 1fr) minmax(220px, .42fr); gap: clamp(32px, 6vw, 84px); align-items: center; padding: clamp(45px, 6vw, 78px) 0 clamp(38px, 5vw, 64px);}
+.sn-profile {padding-left: 28px;}
+.sn-portrait {display: block; width: min(100%, 205px); height: auto; aspect-ratio: 10 / 11; object-fit: cover; object-position: center 35%; border: 1px solid var(--sn-line); border-radius: 5px; margin-bottom: 18px;}
+.sn-home .sn-role {font-size: 1.03rem; margin: 0 0 8px;}
+.sn-profile-links {grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 265px; column-gap: 15px; row-gap: 8px; margin-top: 17px;}
+.sn-profile-links a {justify-content: flex-start; gap: 5px; font-size: .84rem;}
+.sn-about-copy {max-width: 80ch;}
+.sn-about-copy p + p {margin-top: 1em;}
+.sn-news {margin-bottom: 0;}
+.sn-news-year {display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 22px; padding: 20px 0; border-bottom: 1px solid var(--sn-line);}
+.sn-news-year:first-of-type {padding-top: 0;}
+.sn-news-year:last-child {border-bottom: 0; padding-bottom: 0;}
+.sn-home .sn-news-year h3 {font-family: var(--sn-serif); font-size: 1.65rem; font-weight: 400; margin: 0;}
+.sn-news-list {list-style: none; padding: 0; margin: 0; display: grid; gap: 12px;}
+.sn-news-list li {display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: 16px; font-size: .93rem; line-height: 1.65;}
+.sn-news-date {color: var(--sn-muted); font-size: .82rem; font-weight: 600; font-variant-numeric: tabular-nums; padding-top: .1rem;}
+.sn-news-list a {overflow-wrap: anywhere;}
+main.content .pub-entry {padding: .9rem 0 1.05rem; border-bottom: 1px solid var(--sn-line);}
+main.content .pub-entry p {margin: .25rem 0;}
+main.content .pub-title {font-weight: 600; color: var(--sn-ink);}
+main.content .pub-meta {color: var(--sn-muted); font-size: .92rem;}
+@media (max-width: 760px) {
+  .sn-hero {grid-template-columns: 1fr; gap: 24px; padding: 40px 0 32px;}
+  .sn-profile {padding-left: 17px;}
+  .sn-portrait {width: min(100%, 175px);}
+  .sn-profile-links {display: flex; gap: 10px 20px;}
+  .sn-news-year {grid-template-columns: 1fr; gap: 12px;}
+  .sn-news-list li {grid-template-columns: 1fr; gap: 2px;}
+  .sn-news-list {gap: 14px;}
+}
+
+/* Version 4: concise introduction, accessible profile icons, plain yearly news. */
+.sn-home .sn-intro {font-size: clamp(1.1rem, 1.7vw, 1.36rem); line-height: 1.7; max-width: 53ch; color: var(--sn-text);}
+.sn-profile-links {display: flex; flex-wrap: wrap; gap: 10px; max-width: none; margin-top: 17px;}
+.sn-profile-links a {display: inline-flex; justify-content: center; align-items: center; width: 39px; height: 39px; border: 1px solid var(--sn-line); border-radius: 6px; color: var(--sn-ink); text-decoration: none;}
+.sn-profile-links a:hover {color: var(--sn-accent); border-color: var(--sn-accent);}
+.sn-profile-links svg {width: 21px; height: 21px; display: block;}
+.sn-news-list {display: block; list-style: disc outside; padding-left: 1.25rem; margin: 0;}
+.sn-news-list li {display: list-item; margin: 0 0 .55rem; font-size: .95rem; line-height: 1.65;}
+.sn-news-list li:last-child {margin-bottom: 0;}
+.sn-news-list li::marker {color: var(--sn-accent);}
+@media (min-width: 992px) and (max-width: 1120px) {#quarto-header .nav-link {padding-inline: .43rem; font-size: .83rem;}}
+@media (max-width: 760px) {.sn-profile-links {gap: 10px;} .sn-news-list li {display: list-item;} .sn-news-year {gap: 10px;}}
+
+/* SNATUA_LAYOUT_V6 — shared, moderately spaced site frame.
+   The site has no TOC or sidebars. Reset Quarto's article/full outer grid
+   consistently, while leaving the content-specific layouts intact. */
+:root {
+  --sn-page-max: 1180px;
+  --sn-page-gutter: clamp(24px, 7vw, 100px);
+}
+#quarto-content.page-columns {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  padding-inline: 0 !important;
+}
+#quarto-content > main.content {
+  display: block !important;
+  box-sizing: border-box !important;
+  width: min(var(--sn-page-max), calc(100% - 2 * var(--sn-page-gutter))) !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 auto !important;
+  padding: 36px 0 48px !important;
+}
+#quarto-content > main.content:has(> .sn-home) { padding: 0 !important; }
+#quarto-header .navbar-container, .nav-footer {
+  box-sizing: border-box;
+  width: min(var(--sn-page-max), calc(100% - 2 * var(--sn-page-gutter))) !important;
+  max-width: none !important;
+  margin-inline: auto !important;
+  padding-inline: 0 !important;
+}
+/* Limit long prose, without changing the outer alignment of headings. */
+main.content:not(:has(.sn-home)) > p,
+main.content:not(:has(.sn-home)) > section > p {
+  max-width: 85ch;
+}
+@media (max-width: 760px) {
+  :root { --sn-page-gutter: 20px; }
+  #quarto-content > main.content { padding-block: 26px 36px !important; }
+}
+@media (max-width: 360px) {
+  :root { --sn-page-gutter: 16px; }
+}
+
+/* Homepage interior layout */
+#quarto-content > main.content:has(> .sn-home) > #title-block-header {
+  display: none !important;
+}
+#quarto-content .sn-home {
+  display: block !important;
+  grid-template-columns: none !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 0 32px !important;
+}
+#quarto-content .sn-home > .sn-hero {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 390px) !important;
+  align-items: center !important;
+  gap: 42px !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 42px 0 36px !important;
+}
+#quarto-content .sn-home > .sn-hero > * {
+  grid-column: auto !important;
+  grid-row: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+}
+#quarto-content .sn-hero-main h1 {
+  font-size: clamp(2.7rem, 5vw, 4.2rem) !important;
+  margin: 0 0 16px !important;
+}
+#quarto-content .sn-hero-main .sn-intro {
+  font-size: clamp(1.05rem, 1.45vw, 1.24rem) !important;
+  line-height: 1.65 !important;
+  max-width: 64ch !important;
+  margin: 0 !important;
+}
+/* Put the portrait beside the credentials on wider screens so that the
+   profile no longer dictates a tall, largely empty hero row. */
+#quarto-content .sn-profile {
+  display: grid !important;
+  grid-template-columns: 142px minmax(0, 1fr) !important;
+  grid-template-rows: auto auto 1fr !important;
+  gap: 6px 16px !important;
+  align-items: start !important;
+  padding-left: 22px !important;
+}
+#quarto-content .sn-profile .sn-portrait {
+  grid-column: 1 !important;
+  grid-row: 1 / 4 !important;
+  width: 142px !important;
+  height: auto !important;
+  aspect-ratio: 10 / 11 !important;
+  margin: 0 !important;
+  align-self: center;
+}
+#quarto-content .sn-profile .sn-role {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  margin: 0 !important;
+  font-size: .98rem !important;
+}
+#quarto-content .sn-profile .sn-affiliation {
+  grid-column: 2 !important;
+  grid-row: 2 !important;
+  font-size: .85rem !important;
+  line-height: 1.45 !important;
+}
+#quarto-content .sn-profile .sn-profile-links {
+  grid-column: 2 !important;
+  grid-row: 3 !important;
+  margin: 5px 0 0 !important;
+  gap: 6px !important;
+  align-self: start;
+}
+#quarto-content .sn-profile-links a {width: 34px; height: 34px;}
+#quarto-content .sn-profile-links svg {width: 18px; height: 18px;}
+#quarto-content .sn-home > .sn-section {
+  margin: 0 0 25px !important;
+  padding-top: 18px !important;
+  width: 100% !important;
+}
+#quarto-content .sn-section-head {margin-bottom: 15px !important;}
+#quarto-content .sn-grid {gap: 28px !important;}
+#quarto-content .sn-topic {padding-top: 10px !important;}
+#quarto-content .sn-topic h3 {margin: 7px 0 5px !important;}
+#quarto-content .sn-news-year {
+  grid-template-columns: 80px minmax(0, 1fr);
+  gap: 16px;
+  padding: 13px 0 !important;
+}
+#quarto-content .sn-news-list li {margin-bottom: 5px !important; line-height: 1.5 !important;}
+#quarto-content .sn-news-list li:last-child {margin-bottom: 0 !important;}
+@media (max-width: 1050px) {
+
+  #quarto-content .sn-home > .sn-hero {grid-template-columns: minmax(0, 1fr) minmax(0, 235px) !important; gap: 28px !important;}
+  #quarto-content .sn-profile {display: block !important; padding-left: 18px !important;}
+  #quarto-content .sn-profile .sn-portrait {width: 145px !important; margin-bottom: 10px !important;}
+  #quarto-content .sn-profile .sn-affiliation {margin-top: 5px;}
+  #quarto-content .sn-profile .sn-profile-links {margin-top: 10px !important;}
+}
+@media (max-width: 760px) {
+
+  #quarto-content .sn-home > .sn-hero {grid-template-columns: minmax(0, 1fr) !important; gap: 22px !important; padding: 24px 0 !important;}
+  #quarto-content .sn-hero-main h1 {font-size: clamp(2.35rem, 8vw, 3.5rem) !important;}
+  #quarto-content .sn-profile {display: grid !important; grid-template-columns: 112px minmax(0, 1fr) !important; padding-left: 0 !important; border-left: 0; gap: 5px 14px !important;}
+  #quarto-content .sn-profile .sn-portrait {width: 112px !important; margin: 0 !important;}
+  #quarto-content .sn-profile .sn-profile-links {margin-top: 5px !important;}
+  #quarto-content .sn-grid {grid-template-columns: 1fr !important; gap: 16px !important;}
+  #quarto-content .sn-news-year {grid-template-columns: 1fr !important; gap: 8px !important;}
+}
+@media (max-width: 340px) {
+  #quarto-content .sn-profile {grid-template-columns: 86px minmax(0, 1fr) !important;}
+  #quarto-content .sn-profile .sn-portrait {width: 86px !important;}
+}
